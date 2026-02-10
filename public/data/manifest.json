@@ -1,0 +1,31 @@
+{
+  "dataset_version": "20260210",
+  "total": 702,
+  "converted_correct_index_1to4_count": 2,
+  "levels": {
+    "N6": {
+      "file": "n6.json",
+      "count": 200
+    },
+    "N5": {
+      "file": "n5.json",
+      "count": 102
+    },
+    "N4": {
+      "file": "n4.json",
+      "count": 100
+    },
+    "N3": {
+      "file": "n3.json",
+      "count": 100
+    },
+    "N2": {
+      "file": "n2.json",
+      "count": 100
+    },
+    "N1": {
+      "file": "n1_oni.json",
+      "count": 100
+    }
+  }
+}
