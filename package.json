@@ -7,6 +7,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
+    "build": "npx expo export -p web --output-dir dist",
     "convert:questions": "node scripts/convert_questions.mjs"
   },
   "dependencies": {
